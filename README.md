@@ -1,0 +1,1 @@
+# valgresultat2026
